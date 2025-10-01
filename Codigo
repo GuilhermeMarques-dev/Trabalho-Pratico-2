@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int menu(){
+int op;
+do{
+printf("=============SISTEMAS DE JOGOS ONLINE===============\n");
+printf("1. Ranking Recursivo\n");
+printf("2. Registrar Simulacao\n");
+printf("3. Estatisticas de partidas\n");
+printf("4. Simulacao de decisao tatica\n");
+printf("5. Manipulacao de dados com ponteiros\n");
+printf("6. Registrar Jogadores em arquivo\n");
+printf("7. Migrar siatema para struct\n");
+printf("8. Sair\n");
+printf("\nDigite uma opcao: ");
+scanf("%d", &op);
+
+}while(op > 1 || op <= 7);
+return op;
+if (op = 8){
+    return 0;
+}
+}
+
+int main()
+{
+    int op = menu();
+
+    return 0;
+}
